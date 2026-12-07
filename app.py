@@ -58,7 +58,7 @@ if run:
     H = (P + S - T) / (2 * P)
 
   # 물리 모델 업데이트 (자연 냉각 반영)
-  T += -cooling + cooling * H
+  T += -cooling + 2*cooling*H
   t += 1
 
   # 상태 저장
